@@ -1,0 +1,244 @@
+{
+  "candidates": {
+    "1": {
+      "id": 1,
+      "fullname": "Ahumuza Williams",
+      "nationalid": "CM25263733838",
+      "dateofbirth": "2000-08-25",
+      "age": 25,
+      "gender": "M",
+      "education": "Doctorate",
+      "party": "NRM",
+      "manifesto": "He want build gyms all around the country",
+      "address": "Kampala",
+      "phone": "0757694566",
+      "email": "williamsash@gmail.com",
+      "years_experience": 3,
+      "has_criminal_record": false,
+      "is_active": true,
+      "is_approved": true,
+      "created_at": "2026-03-13 11:07:24.015645",
+      "created_by": "admin"
+    }
+  },
+  "candidate_id_counter": 2,
+  "voters": {
+    "1": {
+      "id": 1,
+      "fullname": "Nakabaale Trevor",
+      "nationalid": "CM1727636383525255",
+      "dateofbirth": "2004-06-12",
+      "age": 21,
+      "gender": "M",
+      "address": "kampala",
+      "phone": "0762441532",
+      "email": "christrevor@gmail.com",
+      "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "voter_card_number": "1BQ9FOKCEM6Y",
+      "station_id": 1,
+      "is_verified": true,
+      "is_active": true,
+      "has_voted_in": [
+        1,
+        1
+      ],
+      "registered_at": "2026-03-13 10:57:37.706291",
+      "role": "voter"
+    }
+  },
+  "voter_id_counter": 2,
+  "admins": {
+    "1": {
+      "id": 1,
+      "username": "admin",
+      "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "fullname": "System Administrator",
+      "email": "admin@evote.com",
+      "role": "superadmin",
+      "is_active": true,
+      "created_at": "2026-03-13 10:36:20.582188"
+    }
+  },
+  "admin_id_counter": 2,
+  "stations": {
+    "1": {
+      "id": 1,
+      "name": "Mukono",
+      "location": "Buguju",
+      "region": "Mukono",
+      "capacity": 1000000,
+      "supervisor": "Andrea",
+      "contact": "0762441532",
+      "opening_time": "0900",
+      "closing_time": "1900",
+      "is_active": true,
+      "created_at": "2026-03-13 10:49:21.855994",
+      "created_by": "admin"
+    }
+  },
+  "station_id_counter": 2,
+  "positions": {
+    "1": {
+      "id": 1,
+      "title": "President",
+      "description": "President of all gyms",
+      "level": "National",
+      "max_winners": 1,
+      "min_candidate_age": 25,
+      "is_active": true,
+      "created_at": "2026-03-13 11:08:10.207621",
+      "created_by": "admin"
+    }
+  },
+  "position_id_counter": 2,
+  "polls": {
+    "1": {
+      "id": 1,
+      "title": "Gym Presidentail election",
+      "description": "Leader of all gyms nationwide",
+      "election_type": "General",
+      "start_date": "2026-07-01",
+      "end_date": "2031-07-01",
+      "positions": [
+        {
+          "positionid": 1,
+          "positiontitle": "President",
+          "candidateids": [
+            1
+          ],
+          "maxwinners": 1
+        }
+      ],
+      "station_ids": [
+        1
+      ],
+      "status": "open",
+      "total_votes_cast": 1,
+      "created_at": "2026-03-13 11:12:42.810022",
+      "created_by": "admin"
+    }
+  },
+  "poll_id_counter": 2,
+  "votes": [
+    {
+      "vote_id": "083cd7a7fb611955_1",
+      "poll_id": 1,
+      "position_id": 1,
+      "candidate_id": 1,
+      "voter_id": 1,
+      "station_id": 1,
+      "timestamp": "2026-03-13 11:15:42.689611",
+      "abstained": false
+    }
+  ],
+  "audit_log": [
+    {
+      "timestamp": "2026-03-13 10:41:38.794866",
+      "action": "LOGIN",
+      "user": "admin",
+      "details": "Admin login successful"
+    },
+    {
+      "timestamp": "2026-03-13 10:49:21.859649",
+      "action": "CREATE_STATION",
+      "user": "admin",
+      "details": "Created station Mukono ID 1"
+    },
+    {
+      "timestamp": "2026-03-13 10:49:50.417186",
+      "action": "LOGOUT",
+      "user": "admin",
+      "details": "Admin logged out"
+    },
+    {
+      "timestamp": "2026-03-13 10:57:37.708831",
+      "action": "REGISTER",
+      "user": "Nakabaale Trevor",
+      "details": "New voter registered with card 1BQ9FOKCEM6Y"
+    },
+    {
+      "timestamp": "2026-03-13 11:01:01.212335",
+      "action": "LOGIN",
+      "user": "admin",
+      "details": "Admin login successful"
+    },
+    {
+      "timestamp": "2026-03-13 11:07:24.017113",
+      "action": "CREATE_CANDIDATE",
+      "user": "admin",
+      "details": "Created candidate Ahumuza Williams ID 1"
+    },
+    {
+      "timestamp": "2026-03-13 11:08:10.209749",
+      "action": "CREATE_POSITION",
+      "user": "admin",
+      "details": "Created position President ID 1"
+    },
+    {
+      "timestamp": "2026-03-13 11:12:42.814394",
+      "action": "CREATE_POLL",
+      "user": "admin",
+      "details": "Created poll Gym Presidentail election ID 1"
+    },
+    {
+      "timestamp": "2026-03-13 11:13:26.285233",
+      "action": "ASSIGN_CANDIDATES",
+      "user": "admin",
+      "details": "Updated candidates for poll Gym Presidentail election"
+    },
+    {
+      "timestamp": "2026-03-13 11:13:48.816609",
+      "action": "OPEN_POLL",
+      "user": "admin",
+      "details": "Opened poll Gym Presidentail election"
+    },
+    {
+      "timestamp": "2026-03-13 11:14:02.915557",
+      "action": "LOGOUT",
+      "user": "admin",
+      "details": "Admin logged out"
+    },
+    {
+      "timestamp": "2026-03-13 11:14:16.572146",
+      "action": "LOGIN_FAILED",
+      "user": "1BQ9FOKCEM6Y",
+      "details": "Voter not verified"
+    },
+    {
+      "timestamp": "2026-03-13 11:14:41.461133",
+      "action": "LOGIN",
+      "user": "admin",
+      "details": "Admin login successful"
+    },
+    {
+      "timestamp": "2026-03-13 11:14:54.917652",
+      "action": "VERIFY_ALL_VOTERS",
+      "user": "admin",
+      "details": "Verified 1 voters"
+    },
+    {
+      "timestamp": "2026-03-13 11:14:59.398617",
+      "action": "LOGOUT",
+      "user": "admin",
+      "details": "Admin logged out"
+    },
+    {
+      "timestamp": "2026-03-13 11:15:07.401078",
+      "action": "LOGIN",
+      "user": "1BQ9FOKCEM6Y",
+      "details": "Voter login successful"
+    },
+    {
+      "timestamp": "2026-03-13 11:15:42.689611",
+      "action": "CAST_VOTE",
+      "user": "1BQ9FOKCEM6Y",
+      "details": "Voted in poll Gym Presidentail election Hash 083cd7a7fb611955"
+    },
+    {
+      "timestamp": "2026-03-13 11:16:35.359490",
+      "action": "LOGOUT",
+      "user": "1BQ9FOKCEM6Y",
+      "details": "Voter logged out"
+    }
+  ]
+}
